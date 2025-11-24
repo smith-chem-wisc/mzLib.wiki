@@ -663,6 +663,4 @@ File reading is fundamental to most mzLib applications:
 
 ## See Also
 
-- [Deconvolution Wiki](../MassSpectrometry/Deconvolution/Deconvolution_Wiki.md) - Processing MS data
-- [Spectral Averaging](../SpectralAveraging/) - Combining scans
-- API Documentation - Full method documentation
+- [Deconvolution Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/Spectral-Deconvolution-(Decharging-and-Deisotoping)) - Processing MS data
