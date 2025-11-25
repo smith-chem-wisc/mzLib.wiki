@@ -1,5 +1,3 @@
-# Mass Spectrometry File Reading
-
 ## Overview
 
 The Mass Spectrometry File Reading infrastructure provides a unified interface for reading various MS data file formats from different instrument vendors and processing software. The system automatically detects file types and provides consistent access to spectral data regardless of the underlying format.
