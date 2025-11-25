@@ -659,7 +659,7 @@ var relevantProducts = products
 - [Omics: Digestion](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Digestion) - Enzymatic digestion
 - [Omics: Fragmentation](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Fragmentation) - MS/MS fragmentation
 - [Omics: Decoy Generation](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Decoy-Generation) - Generating decoys
-- [Proteomics](https://github.com/smith-chem-wisc/mzLib/wiki/Proteomics) - Protein-specific features
-- [Transcriptomics](https://github.com/smith-chem-wisc/mzLib/wiki/Transcriptomics) - RNA-specific features
+- [Proteomics](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Proteomics) - Working with proteins and peptides
+- [Transcriptomics](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Transcriptomics) - Working with transcripts and oligos
 - [Chemistry](https://github.com/smith-chem-wisc/mzLib/wiki/Chemistry) - Chemical formula operations
 - [Mass Spectrometry](https://github.com/smith-chem-wisc/mzLib/wiki/Mass-Spectrometry) - MS data processing
