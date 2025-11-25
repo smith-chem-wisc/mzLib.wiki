@@ -1,5 +1,3 @@
-# Chemistry Library
-
 ## Overview
 
 The Chemistry Library provides fundamental chemical data structures and calculations for mass spectrometry and proteomics applications. This library implements the core concepts of chemical elements, isotopes, chemical formulas, and isotopic distributions with high-precision atomic masses based on NIST data.
