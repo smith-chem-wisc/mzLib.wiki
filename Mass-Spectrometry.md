@@ -1060,7 +1060,7 @@ MassSpectrometry
 
 ## See Also
 
-- [Deconvolution Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/Spectral-Deconvolution-(Decharging-and-Deisotoping))) - Detailed deconvolution documentation
-- [MS Data File Reading Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading-%E2%80%90-Mass-Spec) - Reading MS data files
+- [Deconvolution Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/Spectral-Deconvolution-(Decharging-and-Deisotoping)) - Detailed deconvolution documentation
+- [MS Data File Reading](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading:-Mass-Spec) - Reading MS data files
 - [Chemistry Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/Chemistry) - Chemical formula and mass calculations
 - [Spectral Averaging Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/Spectral-Averaging) - Averaging multiple scans
