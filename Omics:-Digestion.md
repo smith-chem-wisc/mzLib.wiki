@@ -957,6 +957,6 @@ var proteinPeptides = proteins
 - [Omics: Base Foundation](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Base-Foundation) - Core omics concepts
 - [Omics: Modifications](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Modifications) - Modification system
 - [Omics: Fragmentation](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Fragmentation) - MS/MS fragmentation
-- [Proteomics](https://github.com/smith-chem-wisc/mzLib/wiki/Proteomics) - Protein-specific features
-- [Transcriptomics](https://github.com/smith-chem-wisc/mzLib/wiki/Transcriptomics) - RNA-specific features
+- [Proteomics](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Proteomics) - Protein-specific features
+- [Transcriptomics](https://github.com/smith-chem-wisc/mzLib/wiki/Omcis:-Transcriptomics) - RNA-specific features
 - [File Reading: Sequence Databases](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading:-Sequence-Databases) - Loading protein/RNA databases
