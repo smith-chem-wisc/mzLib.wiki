@@ -1,5 +1,3 @@
-# Mass Spectrum Deconvolution
-
 ## Overview
 
 The Mass Spectrum Deconvolution infrastructure provides a flexible framework for converting mass spectrometry m/z peaks into neutral mass isotopic envelopes. This system supports multiple deconvolution algorithms and handles both positive and negative ion mode data, with configurable parameters for different experimental setups.
