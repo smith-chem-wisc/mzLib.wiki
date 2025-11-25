@@ -612,7 +612,7 @@ UsefulProteomicsDatabases
 
 ## See Also
 
-- [Sequence Database File Reading](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading-%E2%80%90-Sequence-Databases) - Reading Sequence Database Files
+- [Sequence Database File Reading](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading:-Sequence-Databases) - Reading Sequence Database Files
 - [Omics](https://github.com/smith-chem-wisc/mzLib/wiki/Omics) - Working with omics data - generic base for all supported omics types
 - [Proteomics](https://github.com/smith-chem-wisc/mzLib/wiki/Proteomics) - Working with proteins and peptides
 - [Transcriptomics](https://github.com/smith-chem-wisc/mzLib/wiki/Transcriptomics) - Working with transcripts and oligos
