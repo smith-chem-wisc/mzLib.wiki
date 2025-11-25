@@ -1,5 +1,3 @@
-# Decoy Database Generation
-
 ## Overview
 
 The Decoy Generation infrastructure provides multiple strategies for creating decoy sequences for false discovery rate (FDR) calculation in proteomics and transcriptomics searches. The system supports both protein and RNA sequence decoys with parallel processing capabilities and customizable identifiers.
