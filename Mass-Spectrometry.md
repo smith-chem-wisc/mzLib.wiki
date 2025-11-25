@@ -1,5 +1,3 @@
-# Mass Spectrometry Library
-
 ## Overview
 
 The Mass Spectrometry library provides core data structures and algorithms for representing and manipulating mass spectrometry data. This library implements fundamental concepts including spectra, scans, peaks, deconvolution, and spectral similarity, serving as the foundation for all MS data processing in mzLib.
