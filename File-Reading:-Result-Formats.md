@@ -1035,6 +1035,5 @@ The system supports result files from multiple software versions. See `Readers/E
 - **FlashLFQ**: [GitHub](https://github.com/smith-chem-wisc/FlashLFQ)
 
 ## See Also
-
-- [MS Data File Reading Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading-%E2%80%90-Mass-Spec) - Reading raw spectral data
+- [MS Data File Reading](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading:-Mass-Spec) - Reading raw spectral data
 - [Deconvolution Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/Spectral-Deconvolution-(Decharging-and-Deisotoping)) - Spectrum deconvolution
