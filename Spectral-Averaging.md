@@ -876,5 +876,5 @@ SpectralAveraging (this project)
 
 ## See Also
 
-- [MS Data File Reading Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading-%E2%80%90-Mass-Spec) - Reading input files
+- [MS Data File Reading](https://github.com/smith-chem-wisc/mzLib/wiki/File-Reading:-Mass-Spec)
 - [Deconvolution Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/Spectral-Deconvolution-(Decharging-and-Deisotoping)) - Processing averaged spectra
