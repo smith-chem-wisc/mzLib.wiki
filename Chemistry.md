@@ -825,6 +825,6 @@ for (int i = 0; i < 1000; i++)
 
 ## See Also
 
-- [Proteomics Wiki](../Proteomics/Proteomics_Wiki.md) - Using chemical formulas in proteomics
-- [Mass Spectrometry Wiki](../MassSpectrometry/MassSpectrometry_Wiki.md) - Mass calculations and spectra
+- [Omics: Base Foundation](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Base-Foundation) - Core omics concepts
+- [Mass Spectrometry] (https://github.com/smith-chem-wisc/mzLib/wiki/Mass-Spectrometry) - Mass calculations and spectra
 - [Deconvolution Wiki](https://github.com/smith-chem-wisc/mzLib/wiki/Spectral-Deconvolution-(Decharging-and-Deisotoping)) - Averagine models
