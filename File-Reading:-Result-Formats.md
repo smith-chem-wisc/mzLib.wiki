@@ -1,5 +1,3 @@
-# Search Result File Reading
-
 ## Overview
 
 The Search Result File Reading infrastructure provides a unified interface for reading peptide/protein identification and quantification results from various search engines and tools. The system automatically detects file types and provides consistent access to search results regardless of the source software.
