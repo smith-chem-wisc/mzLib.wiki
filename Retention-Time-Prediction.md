@@ -1,5 +1,3 @@
-# Retention Time Prediction
-
 ## Overview
 
 The Retention Time Prediction infrastructure provides a flexible, extensible framework for predicting chromatographic retention times and electrophoretic migration times for peptides. This system supports multiple prediction algorithms and separation techniques, with built-in handling of post-translational modifications.
