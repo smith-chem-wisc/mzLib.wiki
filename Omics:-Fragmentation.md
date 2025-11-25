@@ -1016,6 +1016,6 @@ var significantMatches = matches
 - [Omics: Base Foundation](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Base-Foundation) - Core omics concepts
 - [Omics: Modifications](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Modifications) - Modification system with neutral losses
 - [Omics: Digestion](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Digestion) - Enzymatic digestion
-- [Proteomics](https://github.com/smith-chem-wisc/mzLib/wiki/Proteomics) - Protein-specific fragmentation
-- [Transcriptomics](https://github.com/smith-chem-wisc/mzLib/wiki/Transcriptomics) - RNA-specific fragmentation
+- [Proteomics](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Proteomics) - Protein-specific fragmentation
+- [Transcriptomics](https://github.com/smith-chem-wisc/mzLib/wiki/Omics:-Transcriptomics) - RNA-specific fragmentation
 - [Mass Spectrometry](https://github.com/smith-chem-wisc/mzLib/wiki/Mass-Spectrometry) - MS data structures and operations
