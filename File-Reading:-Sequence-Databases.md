@@ -1,5 +1,3 @@
-# Protein and Nucleic Acid Database Reading
-
 ## Overview
 
 The UsefulProteomicsDatabases library provides comprehensive infrastructure for reading, parsing, and writing protein and RNA databases in various formats. The system automatically detects database formats, handles modifications, generates decoys, and provides a unified interface for working with biological sequence databases across multiple vendor formats and standards.
